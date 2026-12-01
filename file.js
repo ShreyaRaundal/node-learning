@@ -51,20 +51,22 @@ import fs from "fs";
 // });
 // console.log("2 end");
 
-fs.readFile('data.txt', "utf-8", (err, data) => {
-    if (err) throw err;
-    console.log(data);
-});
+// fs.readFile('data.txt', "utf-8", (err, data) => {
+//     if (err) throw err;
+//     console.log(data);
+// });
 
 
-async function readData() {
-    try {
-        const data = await fs.readFile(
-            "data.txt", "utf-8"
-        );
-        console.log(data);
-    } catch (error) {
-        console.log(error);
-    }
-}
-readData();
+// async function readData() {
+//     try {
+//         const data = await fs.readFile(
+//             "data.txt", "utf-8"
+//         );
+//         console.log(data);
+//     } catch (error) {
+//         console.log(error);
+//     }
+// }
+// readData();
+
+

@@ -1,6 +1,0 @@
-import path from "node:path";
-const uploadPath=path.join(
-    process.cwd(),
-    "uploads","resume.pdf"
-);
-console.log(uploadPath);
